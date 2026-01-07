@@ -1,0 +1,499 @@
+[
+    {
+        "id": 1767732326,
+        "date": "2026-01-06 22:45",
+        "client": "MOHAMED MAHDY",
+        "total": 3000,
+        "cost": 720.0,
+        "profit": 2280.0,
+        "items": [
+            {
+                "Item": "Tooth #11",
+                "Material": "Cobalt Chrome",
+                "Description": "Basic (Solid Classic)",
+                "Cost": 240.0,
+                "Price": 1000
+            },
+            {
+                "Item": "Tooth #11",
+                "Material": "Cobalt Chrome",
+                "Description": "Basic (Solid Classic)",
+                "Cost": 240.0,
+                "Price": 1000
+            },
+            {
+                "Item": "Tooth #11",
+                "Material": "Cobalt Chrome",
+                "Description": "Basic (Solid Classic)",
+                "Cost": 240.0,
+                "Price": 1000
+            }
+        ]
+    },
+    {
+        "id": "90198641",
+        "date": "2026-01-06 22:53",
+        "client": "MAHDY",
+        "total": 6000,
+        "cost": 1440.0,
+        "profit": 4560.0,
+        "items": [
+            {
+                "Item": "Bridge (13-23)",
+                "Material": "Cobalt Chrome",
+                "Description": "6 Units | Basic (Solid Classic)",
+                "Cost": 1440.0,
+                "Price": 6000
+            }
+        ]
+    },
+    {
+        "id": "31330951",
+        "date": "2026-01-06 23:10",
+        "client": "FHGF",
+        "phone": "+20 1000353839",
+        "total": 1000,
+        "cost": 240.0,
+        "profit": 760.0,
+        "items": [
+            {
+                "Item": "Tooth #11",
+                "Material": "Cobalt Chrome",
+                "Description": "Basic (Solid Classic)",
+                "Cost": 240.0,
+                "Price": 1000
+            }
+        ]
+    },
+    {
+        "id": "21170537",
+        "date": "2026-01-06 23:21",
+        "client": "HJ,H",
+        "phone": "+20 J,H",
+        "total": 1000,
+        "cost": 240.0,
+        "profit": 760.0,
+        "items": [
+            {
+                "Item": "Tooth #11",
+                "Material": "Cobalt Chrome",
+                "Description": "Basic (Solid Classic)",
+                "Cost": 240.0,
+                "Price": 1000,
+                "Math_Log": "BASE: Design(200.0) + Print(40.0) = 240.0 | MARGIN: Base Retail x Complexity 1.0 = 1008.00"
+            }
+        ]
+    },
+    {
+        "id": "40385321",
+        "date": "2026-01-06 23:22",
+        "client": "HJ,H",
+        "phone": "+20 J,H",
+        "total": 2600,
+        "cost": 993.5,
+        "profit": 1606.5,
+        "items": [
+            {
+                "Item": "Tooth #11",
+                "Material": "Sterling Silver 925",
+                "Description": "Basic (Solid Classic) | Iced Pave CZ, Enamel Lvl 1, Plate Black Gold, Laser Small",
+                "Cost": 993.5,
+                "Price": 2600,
+                "Math_Log": "BASE: Des(200.0) + Resin(150.0x0.25) + Lab(20.0x2.3) + Ag(0.0x2.3) = 283.50 | MARGIN: Base Retail x Complexity 1.0 = 793.80 | EXTRA: Iced Out (Labor 600.0, StoneCost 0) | EXTRA: Enamel Lvl 1 (Cost 40.0) | EXTRA: Plating Black Gold (Cost 60.0) | EXTRA: Laser Small (Cost 10.0)"
+            }
+        ]
+    },
+    {
+        "id": "13882116",
+        "date": "2026-01-06 23:27",
+        "client": "KL.",
+        "phone": "+20 IUL",
+        "total": 24300,
+        "cost": 2880.0,
+        "profit": 21420.0,
+        "items": [
+            {
+                "Item": "Bridge (13-23)",
+                "Material": "Titanium",
+                "Description": "6 Units | Medium (Drip) | Enamel Lvl 1, Plate Black Gold, Laser Small, Anodize 1 Color",
+                "Cost": 2880.0,
+                "Price": 24300,
+                "Math_Log": "BASE: Design(200.0) + Print(120.0) = 320.0 | MARGIN: Base Retail x Complexity 1.1 = 2956.80 | EXTRA: Enamel Lvl 1 (Cost 40.0, Retail 200.0) | EXTRA: Plating Black Gold (Cost 60.0, Retail 400.0) | EXTRA: Laser Small (Cost 10.0, Retail 200.0) | EXTRA: Anodize 1 Color (Cost 50.0, Retail 300.0)"
+            }
+        ]
+    },
+    {
+        "id": "85155502",
+        "date": "2026-01-06 23:47",
+        "client": "N,JM ",
+        "phone": "+20 N,JN,",
+        "total": 2800,
+        "cost": 290.0,
+        "profit": 2510.0,
+        "items": [
+            {
+                "Item": "Gold Rush (7 Days)",
+                "Material": "Service",
+                "Design": "Service Fee",
+                "Description": "Expedited Production",
+                "Details": [
+                    "Expedited Production"
+                ],
+                "Cost": 0,
+                "Price": 1000,
+                "Math_Log": "Service Fee"
+            },
+            {
+                "Item": "Impression Taking",
+                "Material": "Service",
+                "Design": "Service Fee",
+                "Description": "2 Arches",
+                "Details": [
+                    "2 Arches"
+                ],
+                "Cost": 0,
+                "Price": 400,
+                "Math_Log": "Service Fee"
+            },
+            {
+                "Item": "Tooth #11",
+                "Material": "Cobalt Chrome",
+                "Design": "Basic (Solid Classic)",
+                "Description": "Basic (Solid Classic) + 2 Add-ons",
+                "Details": [
+                    "Enamel: Lvl 1 [+200 EGP]",
+                    "Laser: Small [+200 EGP]"
+                ],
+                "Cost": 290.0,
+                "Price": 1400,
+                "Math_Log": "BASE: Design(200.0) + Print(40.0) = 240.0 | EXTRA: Enamel Cost(40.0) Retail(200.0) | EXTRA: Laser Cost(10.0) Retail(200.0)"
+            }
+        ]
+    },
+    {
+        "id": "76668213",
+        "date": "2026-01-07 00:40",
+        "client": "efsefsf",
+        "phone": "+20 sefsees",
+        "total": 2200,
+        "cost": 520.0,
+        "profit": 1680.0,
+        "status": "Pending",
+        "items": [
+            {
+                "Item": "Tooth #11",
+                "Material": "Cobalt Chrome",
+                "Design": "Basic (Solid Classic)",
+                "Description": "Basic (Solid Classic)",
+                "Details": [],
+                "Cost": 240.0,
+                "Price": 1000,
+                "Math_Log": "Hidden"
+            },
+            {
+                "Item": "Tooth #11",
+                "Material": "Cobalt Chrome",
+                "Design": "Basic (Solid Classic)",
+                "Description": "Basic (Solid Classic)",
+                "Details": [
+                    "Enamel Lvl 1 [+200 EGP]"
+                ],
+                "Cost": 280.0,
+                "Price": 1200,
+                "Math_Log": "Hidden"
+            }
+        ]
+    },
+    {
+        "id": "85594341",
+        "date": "2026-01-07 00:41",
+        "client": "efsefsf",
+        "phone": "+20 sefsees",
+        "total": 2200,
+        "cost": 520.0,
+        "profit": 1680.0,
+        "status": "Pending",
+        "items": [
+            {
+                "Item": "Tooth #11",
+                "Material": "Cobalt Chrome",
+                "Design": "Basic (Solid Classic)",
+                "Description": "Basic (Solid Classic)",
+                "Details": [],
+                "Cost": 240.0,
+                "Price": 1000,
+                "Math_Log": "Hidden"
+            },
+            {
+                "Item": "Tooth #11",
+                "Material": "Cobalt Chrome",
+                "Design": "Basic (Solid Classic)",
+                "Description": "Basic (Solid Classic)",
+                "Details": [
+                    "Enamel Lvl 1 [+200 EGP]"
+                ],
+                "Cost": 280.0,
+                "Price": 1200,
+                "Math_Log": "Hidden"
+            }
+        ]
+    },
+    {
+        "id": "36412709",
+        "date": "2026-01-07 01:18",
+        "client": "egfs",
+        "phone": "+20 segse",
+        "image": null,
+        "items": [
+            {
+                "Item": "Bridge 13-23 (6 units)",
+                "Material": "Cobalt Chrome",
+                "Design": "Basic (Solid)",
+                "Details": [],
+                "Cost": 1440.0,
+                "Price": 6000,
+                "Math_Log": "UnitC: 240.0 | UnitP: 1000 | Qty: 6"
+            }
+        ],
+        "total": 6000,
+        "cost": 1440.0,
+        "profit": 4560.0
+    },
+    {
+        "id": "54701517",
+        "date": "2026-01-07 01:19",
+        "client": "egfs",
+        "phone": "+20 segse",
+        "image": null,
+        "items": [
+            {
+                "Item": "Bridge 13-23 (6 units)",
+                "Material": "Cobalt Chrome",
+                "Design": "Basic (Solid)",
+                "Details": [
+                    "Enamel: Lvl 1 (Basic)",
+                    "Plate: Black",
+                    "Laser: Medium"
+                ],
+                "Cost": 2340.0,
+                "Price": 12300,
+                "Math_Log": "UnitC: 390.0 | UnitP: 2050 | Qty: 6"
+            },
+            {
+                "Item": "Rush Order",
+                "Material": "Service",
+                "Design": "-",
+                "Details": [
+                    "Service Fee"
+                ],
+                "Cost": 0,
+                "Price": 1000.0,
+                "Math_Log": "Service"
+            }
+        ],
+        "total": 13300,
+        "cost": 2340.0,
+        "profit": 10960.0
+    },
+    {
+        "id": "58444204",
+        "date": "2026-01-07 01:40",
+        "client": "mh",
+        "phone": "+20 mbvh",
+        "file_path": null,
+        "file_name": null,
+        "items": [
+            {
+                "Item": "Tooth #11 (x1)",
+                "Material": "Cobalt Chrome",
+                "Design": "Basic (Solid)",
+                "Details": [
+                    "Plate: Silver"
+                ],
+                "Cost": 270.0,
+                "Price": 1200,
+                "Math_Log": "UnitC: 270.0 | UnitP: 1200 | Qty: 1"
+            }
+        ],
+        "total": 1200,
+        "cost": 270.0,
+        "profit": 930.0
+    },
+    {
+        "id": "90802015",
+        "date": "2026-01-07 01:47",
+        "client": "nh",
+        "phone": "+20 v",
+        "file_path": "order_files\\20260107_014735_Report_HJ,H_40385321.txt",
+        "file_name": "Report_HJ,H_40385321.txt",
+        "items": [
+            {
+                "Item": "Tooth #11 (x1)",
+                "Material": "Cobalt Chrome",
+                "Design": "Basic (Solid)",
+                "Details": [
+                    "Enamel Lvl 1 (Basic) (+200.0)",
+                    "Plate Black (+400.0)",
+                    "Laser Small (+200.0)"
+                ],
+                "Cost": 350.0,
+                "Price": 1800,
+                "Math_Log": "Base: Cobalt Chrome | Base C: 240.0 | Base P: 1008.0 | Addon: Enamel | Cost: 40.0 | Price: 200.0 | Addon: Plate Black | Cost: 60.0 | Price: 400.0 | Addon: Laser | Cost: 10.0 | Price: 200.0"
+            },
+            {
+                "Item": "Tooth #11 (x1)",
+                "Material": "Aluminum",
+                "Design": "Basic (Solid)",
+                "Details": [
+                    "Anodize Multi (+450.0)"
+                ],
+                "Cost": 540.0,
+                "Price": 2000,
+                "Math_Log": "Base: Aluminum | Base C: 450.0 | Base P: 1575.0 | Addon: Anodize | Cost: 90.0 | Price: 450.0"
+            },
+            {
+                "Item": "Rush Order",
+                "Material": "Service",
+                "Design": "-",
+                "Details": [
+                    "Service Fee"
+                ],
+                "Cost": 0,
+                "Price": 1000.0,
+                "Math_Log": "Service Fee"
+            },
+            {
+                "Item": "Impression",
+                "Material": "Service",
+                "Design": "-",
+                "Details": [
+                    "Service Fee"
+                ],
+                "Cost": 0,
+                "Price": 200.0,
+                "Math_Log": "Service Fee"
+            },
+            {
+                "Item": "Consultation",
+                "Material": "Service",
+                "Design": "-",
+                "Details": [
+                    "Service Fee"
+                ],
+                "Cost": 0,
+                "Price": 1000.0,
+                "Math_Log": "Service Fee"
+            },
+            {
+                "Item": "Tooth #11 (x1)",
+                "Material": "Silver 925",
+                "Design": "Basic (Solid)",
+                "Details": [
+                    "Iced Out Pave/CZ (+1037.5)"
+                ],
+                "Cost": 1128.5,
+                "Price": 2500,
+                "Math_Log": "Base: Silver 925 | Base C: 513.5 | Base P: 1437.8 | Addon: Iced Pave | Cost: 615.0 | Price: 1037.5"
+            }
+        ],
+        "total": 8500,
+        "cost": 2018.5,
+        "profit": 6481.5
+    },
+    {
+        "id": "30376740",
+        "date": "2026-01-07 02:01",
+        "client": "cvd",
+        "phone": "+20 dv",
+        "file_path": null,
+        "file_name": null,
+        "items": [
+            {
+                "Item": "Teeth: 8, 9, 10, 11, 12 (5 units)",
+                "Material": "Aluminum",
+                "Design": "Basic (Solid)",
+                "Details": [
+                    "Anodize 1 Color (+300.0)"
+                ],
+                "Cost": 2500.0,
+                "Price": 9500,
+                "Math_Log": "Base: Aluminum | Base C: 450.0 | Base P: 1575.0 | Addon: Anodize | Cost: 50.0 | Price: 300.0"
+            }
+        ],
+        "total": 9500,
+        "cost": 2500.0,
+        "profit": 7000.0
+    },
+    {
+        "id": "20897635",
+        "date": "2026-01-07 02:10",
+        "client": "ghvjm",
+        "phone": "+20 hgmhg",
+        "file_path": null,
+        "file_name": null,
+        "items": [
+            {
+                "Item": "Teeth: 22, 23 (2 units)",
+                "Material": "Silver 925",
+                "Design": "Master (Mermaid)",
+                "Details": [
+                    "1x CZ Prong (+250.0)",
+                    "Plate Yellow (+300.0)"
+                ],
+                "Cost": 1128.0,
+                "Price": 5100,
+                "Math_Log": "Base: Silver 925 | Base C: 513.5 | Base P: 2012.9 | Addon: 1x CZ | Cost: 10.5 | Price: 250.0 | Addon: Plate Yellow | Cost: 40.0 | Price: 300.0"
+            }
+        ],
+        "total": 5100,
+        "cost": 1128.0,
+        "profit": 3972.0
+    },
+    {
+        "id": "93975967",
+        "date": "2026-01-07 02:12",
+        "client": "j;juo;",
+        "phone": "+20 j;iojio",
+        "file_path": null,
+        "file_name": null,
+        "items": [
+            {
+                "Item": "Impression",
+                "Material": "Service",
+                "Design": "-",
+                "Details": [
+                    "Service Fee"
+                ],
+                "Cost": 0,
+                "Price": 200.0,
+                "Math_Log": "Service Fee"
+            },
+            {
+                "Item": "Rush Order",
+                "Material": "Service",
+                "Design": "-",
+                "Details": [
+                    "Service Fee"
+                ],
+                "Cost": 0,
+                "Price": 1000.0,
+                "Math_Log": "Service Fee"
+            },
+            {
+                "Item": "Teeth: 21, 22 (2 units)",
+                "Material": "Titanium",
+                "Design": "Basic (Solid)",
+                "Details": [
+                    "Enamel Lvl 1 (Basic) (+200.0)",
+                    "Anodize 1 Color (+300.0)"
+                ],
+                "Cost": 820.0,
+                "Price": 6400,
+                "Math_Log": "Base: Titanium | Base C: 320.0 | Base P: 2688.0 | Addon: Enamel | Cost: 40.0 | Price: 200.0 | Addon: Anodize | Cost: 50.0 | Price: 300.0"
+            }
+        ],
+        "total": 7600,
+        "cost": 820.0,
+        "profit": 6780.0
+    }
+]

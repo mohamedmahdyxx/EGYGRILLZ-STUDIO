@@ -1,0 +1,21 @@
+{
+    "gold scorpion": {
+        "mat": "Silver 925",
+        "des": "Complex (Snake)",
+        "qty_req": 2,
+        "d_style": "Single Stone",
+        "d_set": "Flush",
+        "d_gem": "CZ",
+        "d_cnt": 1,
+        "io_style": "Pave",
+        "io_gem": "CZ",
+        "enamel": false,
+        "e_lvl": "Lvl 1 (Basic)",
+        "plate": true,
+        "p_col": "Yellow",
+        "laser": false,
+        "l_sz": "Small",
+        "anod": false,
+        "a_col": "1 Color"
+    }
+}

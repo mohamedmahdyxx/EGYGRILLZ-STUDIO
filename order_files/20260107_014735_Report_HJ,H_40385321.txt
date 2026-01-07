@@ -1,0 +1,28 @@
+========================================
+      INTERNAL PROFIT REPORT            
+      (DO NOT SHARE WITH CLIENT)        
+========================================
+Order: 40385321 | 2026-01-06 23:22
+Client: HJ,H | +20 J,H
+========================================
+ITEM: Tooth #11
+Material: Sterling Silver 925
+Retail Price: 2,600 EGP
+Est. Cost:    993.50 EGP
+Net Profit:   1,606.50 EGP
+
+--- COST BREAKDOWN & MATH ---
+  > BASE: Des(200.0) + Resin(150.0x0.25) + Lab(20.0x2.3) + Ag(0.0x2.3) = 283.50
+  > MARGIN: Base Retail x Complexity 1.0 = 793.80
+  > EXTRA: Iced Out (Labor 600.0, StoneCost 0)
+  > EXTRA: Enamel Lvl 1 (Cost 40.0)
+  > EXTRA: Plating Black Gold (Cost 60.0)
+  > EXTRA: Laser Small (Cost 10.0)
+----------------------------------------
+
+========================================
+FINANCIAL SUMMARY
+Total Revenue:       2,600 EGP
+Total Cost:         993.50 EGP
+NET PROFIT:       1,606.50 EGP
+========================================
